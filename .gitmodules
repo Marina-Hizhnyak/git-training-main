@@ -1,0 +1,3 @@
+[submodule "modules/module"]
+	path = modules/module
+	url = https://github.com/Marina-Hizhnyak/git-submodule.git
